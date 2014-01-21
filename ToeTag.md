@@ -1,4 +1,3 @@
-## ToeTag
 ![ToeTag Screenshot 1](images/toetag_screenshot01.png) ![ToeTag Screenshot 2](images/toetag_screenshot02.png)
 
 ### Overview
