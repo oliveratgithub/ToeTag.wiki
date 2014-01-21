@@ -4,9 +4,7 @@
 
 * [Download](files/ttsample.zip)
 
-![Screenshot 1](images/maps/ttsample/ttsample01.png) ![Screenshot 2](images/maps/ttsample/ttsample02.png) ![Screenshot 3](images/maps/ttsample/ttsample03.png)
-
-![Screenshot 4](images/maps/ttsample/ttsample04.png) ![Screenshot 5](images/maps/ttsample/ttsample05.png)
+![Screenshot 1](images/maps/ttsample/ttsample01.jpg) ![Screenshot 2](images/maps/ttsample/ttsample02.jpg) ![Screenshot 3](images/maps/ttsample/ttsample03.jpg) ![Screenshot 4](images/maps/ttsample/ttsample04.jpg) ![Screenshot 5](images/maps/ttsample/ttsample05.jpg)
 
 ***
 
