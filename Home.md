@@ -1,4 +1,4 @@
-![ToeTag Screenshot 1](images/toetag_screenshot01.png) ![ToeTag Screenshot 2](images/toetag_screenshot02.png)
+![ToeTag Screenshot 1](wiki/images/toetag_screenshot01.png) ![ToeTag Screenshot 2](wiki/images/toetag_screenshot02.png)
 
 ### Overview
 Basic introduction to ToeTag, background information and history
@@ -14,4 +14,4 @@ This is a collection of other interesting links and resources regarding Quake 1 
 
 ***
 
-[![Made on a Mac](images/made-on-mac.png)](http://www.apple.com/osx/)
+[![Made on a Mac](wiki/images/made-on-mac.png)](http://www.apple.com/osx/)
