@@ -14,4 +14,4 @@ This is a collection of other interesting links and resources regarding Quake 1 
 
 ***
 
-[![Made on a Mac](wiki/images/made-on-mac.png)](http://www.apple.com/osx/)
+[![Made on a Mac](wiki/images/made-on-mac.gif)](http://www.apple.com/osx/)
