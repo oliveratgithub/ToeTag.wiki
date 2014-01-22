@@ -1,0 +1,1 @@
+http://www.gamers.org/dEngine/quake/QDP/qmapspec.html
