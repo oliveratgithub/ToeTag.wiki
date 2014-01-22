@@ -2,6 +2,7 @@
 ### Methods
 * [Constructive Solid Geometry CSG](Constructive Solid Geometry)
 * [Layers](Layers)
+* [Map](Map Files)
 * [QBSP](QBSP)
 * [QuakeC](QuakeC)
 * [VIS](VIS)
