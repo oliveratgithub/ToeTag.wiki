@@ -4,6 +4,7 @@
 1. **LIGHT** will add the lighting information to the .bsp
 1. [VIS](VIS) will do magic and add information about what parts of the map are visible at a given position.
 
+TO-DOs:
 * http://wantonhubris.com/blog/2007/10/27/lighting-ready-to-go/
 
 ***
