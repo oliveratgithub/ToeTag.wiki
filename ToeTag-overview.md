@@ -8,6 +8,7 @@
 ### Functions
 * [Constructive Solid Geometry CSG](Constructive Solid Geometry)
 * [Layers](Layers)
+* [Light](Light)
 * [Map](Map Files)
 * [QBSP](QBSP)
 * [QuakeC](QuakeC)
