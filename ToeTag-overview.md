@@ -1,8 +1,8 @@
-* [Code Base](#code-base)
-    * [Functions](#functions)
-    * [Components](#components)
-* [Application Performance](#application-performance)
-* [Application Settings](#application-settings)
+* [Code Base](./ToeTag-overview#code-base)
+    * [Functions](./ToeTag-overview#functions)
+    * [Components](./ToeTag-overview#components)
+* [Application Performance](./ToeTag-overview#application-performance)
+* [Application Settings](./ToeTag-overview#application-settings)
 
 ## Code base
 ### Functions
