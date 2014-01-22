@@ -1,10 +1,10 @@
 ![ToeTag Screenshot 1](wiki/images/toetag_screenshot01.png) ![ToeTag Screenshot 2](wiki/images/toetag_screenshot02.png)
 
-### Overview
-Basic introduction to ToeTag, background information and history
+### [Overview](wiki/ToeTag Overview)
+Basic introduction to ToeTag, it's Code base, background information and a brief historical wrap up
 
 ### Tutorials
-Find here all you need to know about setting up ToeTag in order to start crafting new Quake 1 maps
+Find here all you need to know about setting up ToeTag and how to craft Quake 1 maps, Camera controls, World modeling, and so on.
 
 ### [Resources](wiki/Resources for ToeTag)
 Contains files and links which might be useful for working in ToeTag, such as Quake 1 textures, etc.
