@@ -2,6 +2,6 @@
 * [Models](#models)
 
 ### Textures
-* http://www.quaddicted.com/wads/
+* https://www.quaddicted.com/files/wads/
 
 ### Models
