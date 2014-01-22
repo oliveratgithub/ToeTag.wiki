@@ -12,6 +12,7 @@
 * [QBSP](QBSP)
 * [QuakeC](QuakeC)
 * [VIS](VIS)
+* [WAD](WAD)
 
 ### Components
 * [LevelEd](LevelEd)
