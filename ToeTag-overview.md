@@ -1,5 +1,5 @@
 ## Code base
-### Methods
+### Functions
 * [Constructive Solid Geometry CSG](Constructive Solid Geometry)
 * [Layers](Layers)
 * [Map](Map Files)
@@ -7,14 +7,14 @@
 * [QuakeC](QuakeC)
 * [VIS](VIS)
 
-## Application Performance
-* [Garbage Collection](Garbage Collection)
-* [Multithreading](Multithreading)
-
-## Related Applications
+## Components
 * [LevelEd](LevelEd)
 * [MDLed](MDLed)
 * [PAKed](PAKed)
 
-## Settings
+## Application Performance
+* [Garbage Collection](Garbage Collection)
+* [Multithreading](Multithreading)
+
+## Application Settings
 * [Target Quake Engine](Target Quake Engine)
