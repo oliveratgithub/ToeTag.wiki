@@ -6,6 +6,7 @@
 
 TO-DOs:
 * http://wantonhubris.com/blog/2007/10/27/lighting-ready-to-go/
+http://wantonhubris.com/blog/2007/10/27/lighting-tweaks/
 
 ***
 [← Overview](ToeTag Overview)
