@@ -12,7 +12,7 @@ Contains files and links which might be useful for working in ToeTag, such as Qu
 ### [Maps](wiki/Maps created with ToeTag)
 A selection of maps entirely made with ToeTag for OS X! Contains download links with the raw files to use with your copy of ToeTag
 
-### More Mac Quake stuff
+### [More Mac Quake stuff](Mac Quake)
 This is a collection of interesting links and resources regarding Quake 1 for Mac OS X.
 
 ***
