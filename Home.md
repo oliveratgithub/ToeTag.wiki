@@ -3,7 +3,7 @@
 ### [Overview](wiki/ToeTag Overview)
 Basic introduction to ToeTag, it's Code base, background information and a brief historical wrap up
 
-### Tutorials
+### [Tutorials](wiki/Tutorials)
 Find here all you need to know about setting up ToeTag and how to craft Quake 1 maps, Camera controls, World modeling, and so on.
 
 ### [Resources](wiki/Resources for ToeTag)
