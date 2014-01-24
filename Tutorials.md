@@ -1,9 +1,9 @@
-* [General](./Tutorials#general)
-    * [Features explained](./Tutorials#features-explained)
-* [Brushes](./ToeTag-overview#application-performance)
-* [Textures](./ToeTag-overview#application-settings)
-* [Lightning](./ToeTag-overview#application-settings)
-* [Hands-on: create your first room](./ToeTag-overview#application-settings)
+* [General](./Tutorials#wiki-general)
+    * [Features explained](./Tutorials#wiki-features-explained)
+* [Brushes](./ToeTag-overview#wiki-brushes)
+* [Textures](./ToeTag-overview#wiki-textures)
+* [Lightning](./ToeTag-overview#wiki-lightning)
+* [Hands-on: create your first room](./ToeTag-overview#wiki-hands-on-create-your-first-room)
 
 
 ## General
