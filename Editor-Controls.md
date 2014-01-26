@@ -88,3 +88,6 @@ You can also hit the `[` and `]` keys to move up or down one grid size from wher
 Quick Groups are an easy way to set up entities that need to stay together. Select the brushes/entities that you want to keep together and press `CMD` + `G`. That will set the group. Then, select a single object in that group and press `CMD` + `OPTION`+ `G` and all of the other members of that group will be selected automatically.
 
 One of the more powerful features here is that if you duplicate a set of brushes/entities that is part of a Quick Group, ToeTag will create a new quick group for the newly generated brushes/entities.
+
+***
+[← Tutorials](Tutorials)
