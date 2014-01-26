@@ -19,3 +19,6 @@ If you create a level using ToeTag, feel free to add it here.
 
 ## Fan Artwork
 *None yet - keep it coming!*
+
+***
+[← Home](Home)
