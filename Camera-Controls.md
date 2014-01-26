@@ -27,7 +27,7 @@ This is the viewport that covers the left half of the editor.
 ## Texture Browser
 This is the viewport in the bottom right corner of the editor window.
 
-![ToeTag 3D Viewport Screenshot](images/tutorials/texture-browser01.png)
+![ToeTag Texture Browser Screenshot](images/tutorials/texture-browser/texture-browser01.png)
 
 * Scroll: `MOUSE WHEEL UP` / `MOUSE WHEEL DOWN`
 * Select Texture: `LEFT MOUSE CLICK`
