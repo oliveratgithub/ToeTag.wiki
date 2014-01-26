@@ -35,3 +35,6 @@ alt="ToeTag Quake 1 Level Editor for OS X - Filtering Preview" width="360" heigh
 
 ## Hands-on: create your first room
 [This tutorial](Create your first room) walks you through the creation of a simple room containing a player and a light.
+
+***
+[← Home](Home)
