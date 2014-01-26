@@ -24,3 +24,6 @@ When you place pivot points you get something very different and much more power
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=zihgR0NEMis" target="_blank"><img src="http://img.youtube.com/vi/zihgR0NEMis/0.jpg" 
 alt="ToeTag Quake 1 Level Editor for OS X - Pivot Rotation Tutorial" width="480" height="360" border="10" /></a>
+
+***
+[← Tutorials](Tutorials)
