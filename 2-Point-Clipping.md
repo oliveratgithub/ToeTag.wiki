@@ -35,4 +35,4 @@ You’ll get something like this:
 alt="ToeTag Quake 1 Level Editor for OS X - Brush Splitting" width="480" height="360" border="10" /></a>
 
 ***
-[← Overview](Tutorials)
+[← Tutorials](Tutorials)
