@@ -17,10 +17,10 @@ To *clear* the pivot point, just press `ESC`.
 This is what it looks like in the 2D viewport:
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=Li6QdzIn7M8" target="_blank"><img src="http://img.youtube.com/vi/Li6QdzIn7M8/0.jpg" 
-alt="ToeTag Quake 1 Level Editor for OS X - "Normal Rotation" Tutorial " width="480" height="360" border="10" /></a>
+alt="ToeTag Quake 1 Level Editor for OS X - Normal Rotation Tutorial" width="480" height="360" border="10" /></a>
 
 ### Rotation with Pivot points
 When you place pivot points you get something very different and much more powerful for rotation:
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=zihgR0NEMis" target="_blank"><img src="http://img.youtube.com/vi/zihgR0NEMis/0.jpg" 
-alt="ToeTag Quake 1 Level Editor for OS X - "Normal Rotation" Tutorial " width="480" height="360" border="10" /></a>
+alt="ToeTag Quake 1 Level Editor for OS X - Pivot Rotation Tutorial" width="480" height="360" border="10" /></a>
