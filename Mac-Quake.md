@@ -1,7 +1,7 @@
 This is a summary of sites and resources all dealing with Quake 1 stuff for Mac and OS X
 
 ### Launcher
-* [Quake X](https://github.com/fruitz-of-dojo/Quake/releases)
+* [Quake 1 for OS X](https://github.com/fruitz-of-dojo/Quake/releases)
 
 ### Quake 1 Engines for Mac
 * [DarkPlaces](http://icculus.org/twilight/darkplaces/)
