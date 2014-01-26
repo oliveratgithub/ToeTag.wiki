@@ -10,7 +10,7 @@
 * [Layers](Layers)
 * [Light](Light)
 * [Map](Map Files)
-* [PAK](PAK Files)
+* [PAK](Quake PAK Format)
 * [QBSP](QBSP)
 * [QuakeC](QuakeC)
 * [VIS](VIS)
