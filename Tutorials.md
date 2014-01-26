@@ -12,8 +12,13 @@
 * [Object Rotation](Object Rotation) - An overview of the various methods of rotating objects.
 
 ### Features explained
-* "QuickLook" on textures in WAD browser: [YouTube Screencast](http://www.youtube.com/watch?v=cHco-lANQr4)
-* "Filtering" of world entities: [YouTube Screencast](http://www.youtube.com/watch?v=EzUmDMizufY)
+#### QuickLook on textures in WAD browser
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=cHco-lANQr4" target="_blank"><img src="http://img.youtube.com/vi/cHco-lANQr4/0.jpg" 
+alt="ToeTag Quake 1 Level Editor for OS X - QuickLook Preview" width="360" height="240" border="10" /></a>
+
+#### Filtering of world entities
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=EzUmDMizufY" target="_blank"><img src="http://img.youtube.com/vi/EzUmDMizufY/0.jpg" 
+alt="ToeTag Quake 1 Level Editor for OS X - Filtering Preview" width="360" height="240" border="10" /></a>
 
 ## Brushes
 * [Creating Brushes](Creating Brushes) - The basics of brush creation and duplication.
