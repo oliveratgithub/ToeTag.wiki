@@ -1,9 +1,9 @@
 The first thing you need to know about any level editor is how to get around in the viewports. ToeTag tries to follow the conventions of the various 3D modeling programs that are already available on the Mac and adds some new things.
 
-* [2D Viewport](./#wiki-2d-viewport)
-* [3D Viewport](./#wiki-3d-viewport)
-* [Texture Browser](./#wiki-texure-browser)
-* [View Bookmarks](./#wiki-view-bookmarks)
+* [2D Viewport](./Camera-Controls#wiki-2d-viewport)
+* [3D Viewport](./Camera-Controls#wiki-3d-viewport)
+* [Texture Browser](./Camera-Controls#wiki-texure-browser)
+* [View Bookmarks](./Camera-Controls#wiki-view-bookmarks)
 
 ## 2D Viewport
 This is the viewport in the top right corner of the editor - the one with the grid lines.
