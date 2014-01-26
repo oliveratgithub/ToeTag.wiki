@@ -14,3 +14,7 @@ This is a summary of sites and resources all dealing with Quake 1 stuff for Mac 
 
 ### Mac Quake Communities
 * [Quake.de - Apple/Mac OS X Board](http://www.quake.de/phpBB2/viewforum.php?f=37&sid=39ffe247c049f3a09e4db9e41277fc1c)
+
+
+***
+[← Home](Home)
