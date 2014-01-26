@@ -16,17 +16,17 @@
 * "Filtering" of world entities: [YouTube Screencast](http://www.youtube.com/watch?v=EzUmDMizufY)
 
 ## Brushes
-* Creating Brushes - The basics of brush creation and duplication.
-* Shaping Brushes - How to change the shape of your brushes.
-* 2-Point Clipping - Clipping brushes against a plane.
-* CSG - Overview of the available Constructive Solid Geometry routines.
+* [Creating Brushes](Creating Brushes) - The basics of brush creation and duplication.
+* [Shaping Brushes](Shaping Brushes) - How to change the shape of your brushes.
+* [2-Point Clipping](2-Point Clipping) - Clipping brushes against a plane.
+* [CSG](CSG Overview) - Overview of the available Constructive Solid Geometry routines.
 
 ## Textures
-* Basics - The basics of how to load and save WAD files, texture browser controls, and how to assign textures to brushes.
-* Alignment - How to align textures on faces.
+* [Basics](Texture Basics) - The basics of how to load and save WAD files, texture browser controls, and how to assign textures to brushes.
+* [Alignment](Texture Alignment) - How to align textures on faces.
 
 ## Lightning
-* No Tutorials at the moment
+*No Tutorials at the moment*
 
 ## Hands-on: create your first room
-This tutorial walks you through the creation of a simple room containing a player and a light.
+[This tutorial](Create your first room) walks you through the creation of a simple room containing a player and a light.
