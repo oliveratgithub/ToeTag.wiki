@@ -14,7 +14,3 @@ A selection of maps entirely made with ToeTag for OS X! Contains download links 
 
 ### [More Mac Quake stuff](wiki/Mac Quake)
 This is a collection of interesting links and resources regarding Quake 1 for Mac OS X.
-
-***
-
-[![Made on a Mac](wiki/images/made-on-mac.gif)](http://www.apple.com/osx/)
